@@ -6,3 +6,4 @@ Toinen työn tuki jota tutkitaan on Githubin discussions. Nämä molemmat työka
 
 * [vaatimukset](vaatimuspuu.md) puurakenteena
 * [Tehtävälista](tehtävälista.md), alustava. 
+* [Testilinkki](testi) 
