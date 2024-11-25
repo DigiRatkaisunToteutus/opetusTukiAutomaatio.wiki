@@ -7,3 +7,11 @@ Toinen työn tuki jota tutkitaan on Githubin discussions. Nämä molemmat työka
 * [vaatimukset](vaatimuspuu.md) puurakenteena
 * [Tehtävälista](tehtävälista.md), alustava. 
 * [Testilinkki](testi) 
+* [Prosessikaavioita](./prosessit/README.md)
+
+# Työskentelyohjeita
+Päivittyy sitä mukaa kun opitaan uutta
+## Tiimi-branchin kanssa työskentely
+Tiimin jäsenillä on tietenkin oma paikallinen repo ja siinä tiimin oma branch johon tiimin jäsen tekee muutoksia. 
+Kun muutos on valmis se viedään tiimin haaraan muiden tiimin jäsenien käyttöä varten. 
+[chatgpt-generoidut-ohjeet tiimin branchin käyttöön](TeamBranchInstructions.md)
