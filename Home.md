@@ -5,7 +5,7 @@ Tässä listataan vaatimukset ja tehtävät ennenkuin niistä tehdään kanban-b
 Toinen työn tuki jota tutkitaan on Githubin discussions. Nämä molemmat työkalut, wiki ja discussions ovat repositoryyn sidoksissa. Oletettavasti ne ovat hyödyllisiä työkaluja työn teon tukeen. 
 
 * [vaatimukset](https://github.com/DigiRatkaisunToteutus/opetusTukiAutomaatio/wiki/vaatimuspuu) puurakenteena
-* [Tehtävälista](tehtävälista.md), alustava. 
+* [Tehtävälista](tehtävälista), alustava. 
 * [Testilinkki](testi) 
 * [Prosessikaavioita](./prosessit/README.md)
 
