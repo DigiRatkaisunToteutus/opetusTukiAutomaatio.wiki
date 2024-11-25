@@ -7,7 +7,7 @@ Toinen työn tuki jota tutkitaan on Githubin discussions. Nämä molemmat työka
 * [vaatimukset](https://github.com/DigiRatkaisunToteutus/opetusTukiAutomaatio/wiki/vaatimuspuu) puurakenteena
 * [Tehtävälista](tehtävälista), alustava. 
 * [Testilinkki](testi) 
-* [Prosessikaavioita](./prosessit/README.md)
+* [Prosessikaavioita](/prosessit/README.md)
 
 *  [prosessikaaviotesti](prosessit/README)
 
