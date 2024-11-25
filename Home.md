@@ -9,6 +9,8 @@ Toinen työn tuki jota tutkitaan on Githubin discussions. Nämä molemmat työka
 * [Testilinkki](testi) 
 * [Prosessikaavioita](./prosessit/README.md)
 
+*  [prosessikaaviotesti](prosessit/README)
+
 # Työskentelyohjeita
 Päivittyy sitä mukaa kun opitaan uutta
 ## Tiimi-branchin kanssa työskentely
