@@ -1,3 +1,4 @@
+```mermaid
 ---
 title: PROSESSIKARTTA V0
 ---
@@ -25,3 +26,27 @@ subgraph syöte
     id2
     id3
 end
+```
+```mermaid
+---
+title: Taso 2 Toimintamalli.
+---
+flowchart RL
+subgraph    2 OPETUKSEN TOTEUTUS
+subgraph  
+   pr_1("2.1 Kurssivalmistelut <br> ➕")
+   pr_2("2.2 Opintojakson <br> arviointi ja tuki <br> ➕")
+   pr_3("2.3 Projektitehtävän jatkuva arviointi <br> ➕")
+end
+
+subgraph   
+   pr_4("2.4 Kurssiarvosanan antaminen <br> ➕")
+   pr_5("2.5 Opintojaksojen kalenteri-aikataulutus <br> ➕")
+   pr_6("2.5 Virallisen toteutussuunnitelman kirjaaminen <br> ➕")
+end
+end
+```
+* [2.1 Kurssivalmistelut](./ProsessinTyonKulku/2.1_kurssivalmistelut.md)
+* [2.2 Opintojaksojen arviointi ja tuki](./ProsessinTyonKulku/2_2_Opintojaksojen_arviointi_ja_tuki.md)
+* [2.3 Projektitehtävän jatkuva arviointi](./ProsessinTyonKulku/projektitehtävän_jatkuva_arviointi.md)
+* [2.4 Kurssiarvosanan antaminen](./ProsessinTyonKulku/projektitehtävän_jatkuva_arviointi.md)
