@@ -38,3 +38,31 @@ Toivottavasti nämä auttavat.
 
 # VSCode output hakemiston konfigurointi
 Launch.json muokkaus. 
+![kuva](https://github.com/user-attachments/assets/9f1a9e9a-ce15-4e82-b80c-ca25daff33f5)
+![kuva](https://github.com/user-attachments/assets/3b28a3a4-2c3c-4b9b-8a1a-68af27afdd70)
+Aukeaa seuraava
+![kuva](https://github.com/user-attachments/assets/f4e1965d-0542-4cdf-9cf8-2eddab2fa789)
+Kirjoita sihen "robot framework". Aukeaa launch.json. Muokkaa "args" esitetyllä tavalla. Nyt loki ja raportti tiedot menevät oikeaan osoitteeseen. 
+
+````
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "robotframework-lsp",
+            "name": "Robot Framework: Launch .robot file",
+            "request": "launch",
+            "cwd": "^\"\\${workspaceFolder}\"",
+            "target": "^\"\\${file}\"",
+            "terminal": "integrated",
+            "env": {},
+            "args": ["--outputdir", "Output"]
+        }
+    ]
+}
+
+````
+
