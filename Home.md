@@ -1,5 +1,5 @@
 Tervetuloa opetusTukiAutomaatio repositoryn wikiin!
-Tässä kokeillaan, miten tätä voi käyttää kehityksen apuna. Tämä voi toimia Confluence-työkalun korvikkeena. 
+Tässä kokeillaan, miten tätä voi käyttää kehityksen apuna. Tavallisesti tiedon vaihtoon käytetään yrityksissä työkalua nimeltä Confluence. Wiki-työkalut voi toimia Confluence-työkalun korvikkeena, koska ne toimivat samaan tapaan. Confluencessa on enemmän automaatiota.
 Tässä listataan vaatimukset ja tehtävät ennenkuin niistä tehdään kanban-boardille issue-komponenttia. 
 
 Toinen työn tuki jota tutkitaan on Githubin discussions. Nämä molemmat työkalut, wiki ja discussions ovat repositoryyn sidoksissa. Oletettavasti ne ovat hyödyllisiä työkaluja työn teon tukeen. 
@@ -8,8 +8,6 @@ Toinen työn tuki jota tutkitaan on Githubin discussions. Nämä molemmat työka
 * [Tehtävälista](tehtävälista), alustava. 
 * [Testilinkki](testi) 
 * [Prosessikaavioita](./prosessit/indeksi)
-
-
 
 # Työskentelyohjeita
 Päivittyy sitä mukaa kun opitaan uutta
