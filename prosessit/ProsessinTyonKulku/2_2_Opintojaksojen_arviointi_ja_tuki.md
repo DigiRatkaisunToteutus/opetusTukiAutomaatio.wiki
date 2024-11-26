@@ -38,5 +38,12 @@ flowchart LR
             3. from-to ruksit pois
             4. muihin ruksit
             5. valitse tyypiksi json
+        * nimeä ladattu tiedosto juoksevasti 1_disc.json jne
+* aja discussionAnalysis.py, anna parametriksi osallistujalista (ladattu aiemmin)
+
+# Lataa muut tehtävät
+* lataa ajankäyttösuunnitelmat
+* lataa miellekartat
+* lataa projektinauhoitteet
 
 

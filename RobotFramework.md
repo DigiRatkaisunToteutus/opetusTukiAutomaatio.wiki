@@ -35,3 +35,6 @@ Toivottavasti nämä auttavat.
 * robot frameworkin virallisa ohjesivuja
    * https://docs.robotframework.org/docs/getting_started/ide#visual-studio-code
    * https://docs.robotframework.org/docs/getting_started/ide 
+
+# VSCode output hakemiston konfigurointi
+Launch.json muokkaus. 
