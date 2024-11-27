@@ -1,0 +1,152 @@
+Using a **resources folder** in Robot Framework helps organize shared files, such as resource files (`.resource`), test data files, or custom libraries. Here's how to set it up and use it effectively:
+
+---
+
+### **1. Create a Resources Folder**
+In your project, create a folder called `resources` to store shared files.
+
+#### Example Project Structure:
+```
+project/
+│
+├── resources/             # Folder for shared resources
+│    ├── common.resource   # Shared Robot Framework keywords
+│    ├── test_data.json    # Test data files
+│    ├── custom_lib.py     # Custom Python library
+│
+├── tests/                 # Test suite files
+│    ├── example_test.robot
+│
+├── output/                # Output folder for logs/reports
+│
+├── pyproject.toml         # Project configuration file
+```
+
+---
+
+### **2. Reference the Resources Folder in Your Test Cases**
+You can import resource files or libraries from the `resources` folder using relative paths or by adding the folder to your `PYTHONPATH`.
+
+#### **Option 1: Import Resource Files Using Relative Paths**
+In your `.robot` test files:
+```robot
+*** Settings ***
+Resource    ../resources/common.resource
+```
+
+#### **Option 2: Add Resources Folder to Python Path**
+If you want to use custom Python libraries or avoid long relative paths, add the `resources` folder to the `PYTHONPATH`.
+
+##### Temporary Method:
+Run the following command before running your tests:
+```bash
+export PYTHONPATH=$PYTHONPATH:/path/to/resources  # Linux/Mac
+set PYTHONPATH=%PYTHONPATH%;C:\path\to\resources  # Windows
+```
+
+##### Permanent Method:
+Add the following to your test file or `pyproject.toml`:
+```robot
+*** Settings ***
+Library    custom_lib.py
+```
+
+In `pyproject.toml`:
+```toml
+[tool.robot]
+pythonpath = ["resources"]
+```
+
+---
+
+### **3. Create and Use Resource Files**
+Resource files allow you to reuse common keywords, variables, and settings.
+
+#### Example `resources/common.resource`:
+```robot
+*** Variables ***
+${BASE_URL}    https://example.com
+
+*** Keywords ***
+Open Example Page
+    Open Browser    ${BASE_URL}    chrome
+    Maximize Browser Window
+```
+
+#### Example `tests/example_test.robot`:
+```robot
+*** Settings ***
+Resource    ../resources/common.resource
+
+*** Test Cases ***
+Open Example Page
+    Open Example Page
+```
+
+---
+
+### **4. Use Resource Files for Test Data**
+If you store test data (e.g., JSON, Excel) in the `resources` folder, ensure you reference it correctly in your tests or custom libraries.
+
+#### Example `resources/test_data.json`:
+```json
+{
+    "username": "user1",
+    "password": "pass123"
+}
+```
+
+#### Custom Python Library to Load Test Data:
+```python
+import json
+import os
+
+def load_test_data(file_name):
+    resources_path = os.path.join(os.path.dirname(__file__), file_name)
+    with open(resources_path, 'r') as file:
+        return json.load(file)
+```
+
+#### Usage in Test Case:
+```robot
+*** Settings ***
+Library    ../resources/custom_lib.py
+
+*** Test Cases ***
+Load Test Data
+    ${data}=    Load Test Data    test_data.json
+    Log    ${data["username"]}
+```
+
+---
+
+### **5. Use VS Code Configuration for Resources**
+If you use Visual Studio Code, ensure the `resources` folder is recognized by the Robot Framework Language Server.
+
+1. Open VS Code settings (`Ctrl+Comma` or `Cmd+Comma`).
+2. Search for **"robot.pythonpath"** and add the `resources` folder:
+   ```json
+   "robot.pythonpath": [
+       "resources"
+   ]
+   ```
+
+---
+
+### **6. Run Tests**
+Run the tests using the `robot` command from the root project folder:
+```bash
+robot --outputdir output tests/
+```
+
+---
+
+### **Best Practices for Using a Resources Folder**
+- **Organize by Functionality**: Group similar keywords, variables, or data in separate resource files (e.g., `ui.resource`, `api.resource`).
+- **Use Meaningful Names**: Name files descriptively to understand their purpose at a glance.
+- **Centralize Constants and Variables**: Store reusable constants and variables in a single resource file.
+- **Add Documentation**: Use comments and docstrings in resource files for better maintainability.
+
+---
+
+This approach ensures clean project organization and easy reuse of resources. Let me know if you need additional help!

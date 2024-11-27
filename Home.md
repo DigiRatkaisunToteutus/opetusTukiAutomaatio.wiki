@@ -18,3 +18,7 @@ Kun muutos on valmis se viedään tiimin haaraan muiden tiimin jäsenien käytt�
 
 # Asennusohjeita ja ongelman selvitystä
 [Robot framework täydentäviä asennusohjeita](RobotFramework)
+
+# Resources hakemiston käytön pohdinta
+[ChatGPT:n generoima](resources-hakemisto) ohje miten resources hakemistoa voisi käyttää automaattisesti. 
+käytämme suhteellista hakemistoviittausta robot-tiedostojen sisällä: Option 1 tuossa ylläolevassa linkissä. 

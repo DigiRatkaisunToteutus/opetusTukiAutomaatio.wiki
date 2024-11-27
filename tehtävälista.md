@@ -21,6 +21,24 @@ Osaa näistä ei välttämättä voi automatisoida.
     * videoiden asettaminen julkisiksi.
 ### Arvioinnin ja opetuksen tuki
 * hampurilaispalaute tehtävästä chatgpt-avusteisesti. annetaan "hyvää" lista "parannettavaa" lista. 
+#### keskustelutehtävien tarkastelun automatisointi
+* Pitää saaada keskustelut helposti ja nopeasti analysoitua, jotta voi ottaa kohdistetusti osaa keskusteluun (tämä liittyy [ainakin seuraavaan vaatimukseen](./vaatimuspuu.md#on-tuettava-ja-seurattava-vuorovaikutusta-riittävällä-tasolla-automaattisesti))
+##### alkuperäinen keskusteluryhmä- toiminnan "nauhoite"
+* lataa keskustelut kansioon taskDiscussions
+    1. oikean puolen valikko -> näytä forum aktiviteetit
+    2. Jokaiselle forumille tee
+        * Lataa jsonit.     
+            1. more->
+            2. export->
+            3. from-to ruksit pois
+            4. muihin ruksit
+            5. valitse tyypiksi json
+        * nimeä ladattu tiedosto juoksevasti 1_disc.json jne
+* aja discussionAnalysis.py, anna parametriksi osallistujalista (ladattu aiemmin)
+* avaa generoitu allDiscussions.xlsx
+* Kopioi kaikki tiedot arviointiexcelin välilehdelle 
+
+
 
 ### git-projektitehtävän arviointi
 * git repositoryjen analyysi arvointia varten
