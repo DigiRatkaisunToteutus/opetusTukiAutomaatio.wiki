@@ -1,5 +1,6 @@
 # Tehtävät
 Osaa näistä ei välttämättä voi automatisoida. 
+Nämä ovat työmuistiinpanoja. **Lue 2_2_Opintojaksojen_arvointi_ja_tuki.md**. Siinä on askeleet joita aletaan toteuttaa tässä projektissa.
 ## toteutuksen osat ja integrointi
 ### Kurssivalmistelut-prosessi (2-taso)
 * youtube videon valmistelu materiaaliksi 
@@ -50,7 +51,9 @@ Osaa näistä ei välttämättä voi automatisoida.
             * min-max-merkkimäärä, 
             * avainsanojen määrä
             * työnkulku askelien määrä, 
-            * Jos kommitissa olevien tiedostojen määrä: dokumentointi ja robotti, sekä vuokaavio (BPMN-sijasta), se on merkittävä.
+            * Jos kommitissa seuraavat kolme tiedostoa se on merkittävä: 
+                * dokumentointi: Lisää työnkulkutason dokumenttiin toteuttamasi askel (avainsana) purettuna aliaskeliksi mermaid flowchart-kaaviona. Samaan dokumenttiin tekstikuvausta askelista. 
+                * Toteutus: robotti (askel työnkulkurobotti-tiedostoon + resurssitiedosto jossa aliaskeleet). 
 
 * project kanban historian analyysi: https://github.blog/news-insights/see-your-project-s-history-with-the-activity-view/. where is project activity view github
     * You can use Pulse to see an overview of a repository's pull request, issue, and commit activity.

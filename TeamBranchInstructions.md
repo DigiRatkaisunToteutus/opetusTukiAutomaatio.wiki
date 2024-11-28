@@ -1,3 +1,4 @@
+## chatgpt generoimat ohjeet
 To merge changes from a **team branch** into the **main branch** with the rules you described (protected main branch, requiring a review, and linear history), the process typically involves the following steps:
 
 ---

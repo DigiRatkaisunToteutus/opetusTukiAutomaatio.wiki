@@ -134,12 +134,28 @@ flowchart LR
 ```
 
 # 2_2_4 Lataa muut tehtävät
-* lataa ajankäyttösuunnitelmat
-* lataa miellekartat
-* lataa projektinauhoitteet
-* aja kopioiJaNimeä.py
+* 2_2_4_1 lataa ajankäyttösuunnitelmat
+* 2_2_4_2 lataa miellekartat
+* 2_2_4_3 lataa projektinauhoitteet
+* 2_2_4_4 kopioi juureen ja aja handle_all_task_zips.py 
+```mermaid
+---
+title: 2.2.4 Lataa muut tehtävät
+---
+flowchart LR
+    start@{ shape: circ, label: "Start" }
+    stop@{ shape: dbl-circ, label: "Stop" }
+    1_pr([2_2_4_1 lataa ajankäyttösuunnitelmat])
+    2_pr([2_2_4_2 lataa miellekartat])
+    3_pr([2_2_4_3 lataa projektinauhoitteet])
+    4_pr([2_2_4_4 kopioi juureen ja aja handle_all_task_zips])
+
+    start-->1_pr-->2_pr-->3_pr-->4_pr-->stop
+
+```
 
 # 2_2_5 Tee arvointi
+* Tätä ei voi automatisoida.
 * Jokaista tehtävää kohden 
     *  Jokaista opiskelijaa kohden
        * Arvioi suoritus, anna pisteet
