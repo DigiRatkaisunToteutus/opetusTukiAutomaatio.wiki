@@ -42,7 +42,7 @@ end
 subgraph   
    pr_4("2.4 Kurssiarvosanan antaminen <br> ➕")
    pr_5("2.5 Opintojaksojen kalenteri-aikataulutus <br> ➕")
-   pr_6("2.5 Virallisen toteutussuunnitelman kirjaaminen <br> ➕")
+   pr_6("2.6 Virallisen toteutussuunnitelman kirjaaminen <br> ➕")
 end
 end
 ```
@@ -50,3 +50,5 @@ end
 * [2.2 Opintojaksojen arviointi ja tuki](./ProsessinTyonKulku/2_2_Opintojaksojen_arviointi_ja_tuki.md)
 * [2.3 Projektitehtävän jatkuva arviointi](./ProsessinTyonKulku/projektitehtävän_jatkuva_arviointi.md)
 * [2.4 Kurssiarvosanan antaminen](./ProsessinTyonKulku/projektitehtävän_jatkuva_arviointi.md)
+* [2.6 Virallisen toteutussuunnitelman kirjaaminen](./ProsessinTyonKulku/2_6_Virallisen_toteutussuunnitelman_kirjaaminen.md)
+* [2.5 Opintojaksojen kalenteri-aikataulutus](./ProsessinTyonKulku/2_5_Opintojaksojen_kalenteri-aikataulutus%20.md)

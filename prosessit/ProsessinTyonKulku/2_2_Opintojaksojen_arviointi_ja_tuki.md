@@ -5,9 +5,17 @@
 2. Kun olet jonkin aikaa tehnyt, mieti pitäisikö askel purkaa useammaksi selkeyden vuoksi. 
     * Huomaa että osa askeleesta toteutetaan resurssitiedostossa. 
 3. Tee graafinen esitys muutoksista ja esitä se asiakkaan edustajalle (eli opettajale) hyväksyttäväksi 
+* **HUOM: opettaja jakaa tehtävät, jokaiselle tulee eri prosessiaskel.**
+* **tehtävät jaetaan lähtökohtaisesti zoom tapaamisissa**
+
+# 2_2_0 Mene kurssisivulle
+* 2_2_0_1 kirjaudu moodleen
+* 2_2_0_2 Näytä kaikki kurssit
+* 2_2_0_3 Etsi kurssi 
+* 2_2_0_4 Klikkaa kurssin nimeä
 
 # 2_2_1 Valmistelu, ajetaan pari kertaa alkuvaihessa.
-* 2_2_1_1 Kirjaudu moodleen 
+* 2_2_1_1 Kirjaudu moodleen
 * 2_2_1_2 Hae kurssin osallistujayhteenveto
 * 2_2_1_3 Siirrä ladattu tiedosto käsiteltäväksi
 * 2_2_1_4 aja createExcelForGrading.py ja anna parametriksi ladatun tiedoston nimi
@@ -153,6 +161,11 @@ flowchart LR
     start-->1_pr-->2_pr-->3_pr-->4_pr-->stop
 
 ```
+# 2_2_5 Lataa tentin tulokset
+* 2_2_5_1 Etsi ja avaa tentti TENTINNIMI
+* 2_2_5_2 Lataa tentin tulokset exelinä
+* 2_2_5_3 Kopioi tulokset arviointiexelin välilehteen Tentti 
+  
 
 # 2_2_5 Tee arvointi
 * Tätä ei voi automatisoida.
