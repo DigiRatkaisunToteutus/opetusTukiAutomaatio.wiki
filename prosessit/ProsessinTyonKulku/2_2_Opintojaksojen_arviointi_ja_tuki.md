@@ -167,8 +167,26 @@ flowchart LR
 * 2_2_5_3 Kopioi tulokset arviointiexelin välilehteen Tentti 
   
 
-# 2_2_5 Tee arvointi
+# 2_2_6 Tee arvointi
 * Tätä ei voi automatisoida.
 * Jokaista tehtävää kohden 
     *  Jokaista opiskelijaa kohden
-       * Arvioi suoritus, anna pisteet
+        * Kirjallinen arvointi,
+            * missä parannettavaa - lista
+            * mikä hyvää - lista 
+            * Kirjoita "hampurilaispalaute"
+        * Pistearviointi 
+
+# 2_2_6 Ryhmien muodostamisen tuki
+* 2_2_6_1 etsi yhden hengen ryhmät
+* 2_2_6_2 Jokaista ryhmää kohti
+* 2_2_6_3 ae opiskelutahti-tavoite
+* 2_2_6_4 hae arvosanatavoite
+* 2_2_6_5 hae osaamisarvio
+* 2_2_6_6 hae viimeisin käynti työtilassa
+* 2_2_6_7 Kun kaikki haettu tee exceli
+
+# 2_2_7 Ajastettu robotin ajo-muistutus ja ajo
+Tätä ei ehkä kannata automatisoida
+Tarkasta kerran päivässä kalenteri
+Jos kalenterissa on jonkin automaation ajo, lähetä siitä muistutus ajo-linkin kanssa. 
