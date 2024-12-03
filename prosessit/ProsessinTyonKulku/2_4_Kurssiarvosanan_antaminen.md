@@ -1,0 +1,1 @@
+Avataan peppi ja katsotaan moodlen arviointikirjasta tai omista muistiinpanoista arviot ja laitetaan ne kerralla Peppiin. 
